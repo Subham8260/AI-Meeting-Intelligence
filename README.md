@@ -46,7 +46,7 @@
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/yourusername/ai-meeting-intelligence
+git clone https://github.com/Subham8260/ai-meeting-intelligence
 cd ai-meeting-intelligence
 
 # 2. Setup environment
@@ -65,7 +65,7 @@ Open **http://localhost:8501** in your browser.
 
 ```bash
 # 1. Clone & setup
-git clone https://github.com/yourusername/ai-meeting-intelligence
+git clone https://github.com/Subham8260/ai-meeting-intelligence
 cd ai-meeting-intelligence
 python -m venv venv
 
